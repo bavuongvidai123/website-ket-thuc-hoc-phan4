@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Góp ý | Báo Điện Tử</title>
+  <meta name="description" content="Gửi góp ý, nhận xét về nội dung và giao diện của Báo Điện Tử.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,700;0,8..60,800;0,8..60,900;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true"><i></i><i></i></div>
+  <div class="progress"></div>
+  <div class="curtain" aria-hidden="true"><i class="c1"></i><i class="c2"><span>Báo Điện Tử</span></i></div>
+
+  <header class="site">
+    <div class="topbar"><div class="wrap"><span id="today" class="today"></span><span id="wx-mini" class="wx-mini" hidden></span></div></div>
+    <div class="masthead wrap">
+      <a class="brand" href="index.html">Báo Điện Tử</a>
+      <p class="slogan">Kết nối tri thức – Kiến tạo tương lai</p>
+    </div>
+  </header>
+
+  <nav class="mainnav" aria-label="Chuyên mục">
+    <div class="wrap navin">
+      <button class="burger" aria-expanded="false" aria-controls="menu">Chuyên mục ☰</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Thời sự</a></li>
+        <li><a href="quoc-te.html">Quốc tế</a></li>
+        <li><a href="giai-tri.html">Giải trí</a></li>
+        <li><a href="the-thao.html">Thể thao</a></li>
+        <li><a href="thoi-tiet.html">Thời tiết</a></li>
+        <li><a href="gop-y.html" class="active">Góp ý</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="ticker">
+    <div class="wrap">
+      <span class="ticker-label">Tin mới</span>
+      <div class="ticker-view"><div class="ticker-track">
+        <a href="index.html#tphcm">TP.HCM lần đầu thu ngân sách vượt 1 triệu tỉ đồng</a>
+        <a href="index.html#robot">VinDynamics xuất xưởng robot hình người Dyno đầu tiên</a>
+        <a href="quoc-te.html#lilly">Retatrutide vượt Zepbound sau 80 tuần thử nghiệm</a>
+        <a href="the-thao.html">Champions League: 9 trận trong đêm nay, Barcelona gặp Man City lúc 03:00</a>
+        <a href="thoi-tiet.html">Dự báo Hà Nội trở lạnh từ ngày 10/12</a>
+      </div></div>
+    </div>
+  </div>
+
+  <section class="pagehead">
+    <div class="wrap">
+      <p class="kicker">Liên hệ</p>
+      <h1><span class="mask"><span>Góp ý</span></span></h1>
+      <p class="lede">Bạn thấy bài viết cần sửa, giao diện khó dùng hoặc muốn đề xuất chuyên mục mới? Hãy cho chúng tôi biết.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section wrap">
+      <div class="feedback">
+
+        <aside class="fb-side reveal">
+          <h2>Ý kiến của bạn giúp trang tốt hơn</h2>
+          <ul>
+            <li>Các ô có dấu * là bắt buộc.</li>
+            <li>Nội dung góp ý tối thiểu 10 ký tự.</li>
+            <li>Nếu cần phản hồi, hãy ghi email chính xác.</li>
+          </ul>
+          <p class="fb-note">Đây là website tĩnh của đồ án học phần nên chưa có máy chủ nhận thư. Sau khi gửi, ý kiến được lưu trên trình duyệt của bạn và bạn có thể gửi tiếp qua email bằng nút trong phần xác nhận.</p>
+        </aside>
+
+        <div class="fb-main reveal">
+          <form id="feedback-form" novalidate>
+
+            <div class="field">
+              <label for="fb-name">Họ và tên *</label>
+              <input id="fb-name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="err-name">
+              <p class="err" id="err-name" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="fb-email">Email *</label>
+              <input id="fb-email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="err-email">
+              <p class="err" id="err-email" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="fb-topic">Bạn muốn góp ý về *</label>
+              <select id="fb-topic" name="topic" aria-describedby="err-topic">
+                <option value="">Chọn một mục</option>
+                <option>Thời sự</option>
+                <option>Quốc tế</option>
+                <option>Giải trí</option>
+                <option>Thể thao</option>
+                <option>Thời tiết</option>
+                <option>Giao diện website</option>
+                <option>Khác</option>
+              </select>
+              <p class="err" id="err-topic" role="alert"></p>
+            </div>
+
+            <fieldset class="field rate" aria-describedby="err-rate">
+              <legend>Mức độ hài lòng *</legend>
+              <div class="rate-row">
+                <label><input type="radio" name="rate" value="1"><span>1<small>Rất kém</small></span></label>
+                <label><input type="radio" name="rate" value="2"><span>2<small>Kém</small></span></label>
+                <label><input type="radio" name="rate" value="3"><span>3<small>Bình thường</small></span></label>
+                <label><input type="radio" name="rate" value="4"><span>4<small>Tốt</small></span></label>
+                <label><input type="radio" name="rate" value="5"><span>5<small>Rất tốt</small></span></label>
+              </div>
+              <p class="err" id="err-rate" role="alert"></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="fb-msg">Nội dung góp ý *</label>
+              <textarea id="fb-msg" name="message" rows="6" maxlength="1000" aria-describedby="err-msg fb-count"></textarea>
+              <div class="fb-meta"><p class="err" id="err-msg" role="alert"></p><span id="fb-count">0/1000</span></div>
+            </div>
+
+            <label class="check">
+              <input type="checkbox" id="fb-ok" name="ok">
+              <span>Tôi đồng ý cho Báo Điện Tử dùng ý kiến này để cải thiện trang. *</span>
+            </label>
+            <p class="err" id="err-ok" role="alert"></p>
+
+            <div class="fb-actions">
+              <button type="submit" class="btn">Gửi góp ý</button>
+              <button type="reset" class="btn ghost">Xóa nội dung</button>
+            </div>
+          </form>
+
+          <div class="fb-done" id="fb-done" hidden tabindex="-1">
+            <h3>Đã nhận góp ý của bạn</h3>
+            <p id="fb-done-text"></p>
+            <dl id="fb-summary"></dl>
+            <div class="fb-actions">
+              <a class="btn" id="fb-mail" href="#">Gửi thêm qua email</a>
+              <button type="button" class="btn ghost" id="fb-again">Gửi góp ý khác</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <noscript><p class="wmsg">Cần bật JavaScript để gửi góp ý.</p></noscript>
+    </section>
+  </main>
+
+  <div class="nextpage"><a href="index.html">Tiếp theo: Thời sự <span class="arrow">→</span></a></div>
+
+  <dialog class="reader" id="reader" aria-label="Đọc bài">
+    <button class="reader-close" type="button" aria-label="Đóng bài">×</button>
+    <div class="reader-in"><div class="reader-content"></div></div>
+  </dialog>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="index.html">Báo Điện Tử</a>
+          <p>Đồ án học phần. Nội dung tin được viết lại từ các nguồn ghi ở cuối mỗi bài. Ảnh do người thực hiện cung cấp, ảnh minh họa đã được ghi chú.</p>
+        </div>
+        <ul>
+          <li><a href="index.html">Thời sự</a></li>
+          <li><a href="quoc-te.html">Quốc tế</a></li>
+          <li><a href="giai-tri.html">Giải trí</a></li>
+          <li><a href="the-thao.html">Thể thao</a></li>
+          <li><a href="thoi-tiet.html">Thời tiết</a></li>
+          <li><a href="gop-y.html">Góp ý</a></li>
+        </ul>
+      </div>
+      <p class="copy">© 2026 Nguyễn Việt Hoàng, khoa Công nghệ thông tin, Trường Đại học Hải Phòng.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
